@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Creating an object
+        const person = {
+            name: "Niharika",
+            class:10,
+            fee :200000,
+            address:"Ghaziabad"
+        };
+
+        // Accessing object properties
+        // document.write("<br> Name: " + person.name);
+        // document.write("<br> Class: " + person.class);
+        // document.write("<br> fee: " + person.fee);
+        // document.write("<br> Address: " + person.address);
+
+        for(let x in person){
+            document .write(person[x]+"<br>");
+        }
+
+    </script>
+
+
+    
+</body>
+</html>
