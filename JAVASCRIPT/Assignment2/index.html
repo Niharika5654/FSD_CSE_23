@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Booking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="logo">🚌</div>
+        <h1>Bus Booking System</h1>
+    </div>
+
+    <div class="section-title">
+        User Information
+    </div>
+
+    <div class="form">
+
+        <div class="form-row">
+            <label>User Name</label>
+            <input type="text" id="username">
+        </div>
+
+        <div class="form-row">
+            <label>User Age</label>
+            <input type="number" id="age">
+        </div>
+
+        <div class="form-row">
+            <label>Aadhaar Number</label>
+            <input type="text" id="aadhaar">
+        </div>
+
+        <div class="form-row">
+            <label>Select Your City</label>
+            <select id="city">
+                <option value="">Select City</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Lucknow">Lucknow</option>
+                <option value="Jaipur">Jaipur</option>
+                <option value="Agra">Agra</option>
+                <option value="Varanasi">Varanasi</option>
+            </select>
+        </div>
+
+        <div class="form-row">
+            <label>Select Date</label>
+            <input type="date" id="travelDate">
+        </div>
+
+    </div>
+
+    <div class="section-title">
+        Bus Information
+    </div>
+
+    <div class="bus-information">
+
+        <div>
+            <input type="radio" name="bus" id="acBus"
+                   value="AC Bus" data-price="2000">
+
+            <label for="acBus">
+                AC Bus : 2000
+            </label>
+        </div>
+
+        <br>
+
+        <div>
+            <input type="radio" name="bus" id="nonAcBus"
+                   value="Non-AC Bus" data-price="1500">
+
+            <label for="nonAcBus">
+                Non-AC Bus : 1500
+            </label>
+        </div>
+
+    </div>
+
+    <div class="seat-area">
+
+        <div class="bus-price">
+            <span id="selectedBusText">
+                Select Bus
+            </span>
+        </div>
+
+        <div class="seat-selection">
+            <label>Select your Seat</label>
+
+            <select id="seat">
+                <option value="">Select Seat</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select>
+        </div>
+
+    </div>
+
+    <div class="button-area">
+        <button id="bookBtn">Book Now</button>
+    </div>
+
+    <div id="ticket" class="ticket">
+
+        <h2>Ticket Booked Successfully</h2>
+
+        <p>
+            <strong>Passenger:</strong>
+            <span id="ticketName"></span>
+        </p>
+
+        <p>
+            <strong>Age:</strong>
+            <span id="ticketAge"></span>
+        </p>
+
+        <p>
+            <strong>Aadhaar Number:</strong>
+            <span id="ticketAadhaar"></span>
+        </p>
+
+        <p>
+            <strong>City:</strong>
+            <span id="ticketCity"></span>
+        </p>
+
+        <p>
+            <strong>Travel Date:</strong>
+            <span id="ticketDate"></span>
+        </p>
+
+        <p>
+            <strong>Bus Type:</strong>
+            <span id="ticketBus"></span>
+        </p>
+
+        <p>
+            <strong>Seat Number:</strong>
+            <span id="ticketSeat"></span>
+        </p>
+
+        <p>
+            <strong>Fare:</strong>
+            ₹<span id="ticketFare"></span>
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
